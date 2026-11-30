@@ -253,9 +253,9 @@ const StatusCard = ({ deviceId, position, onClose, disableActions, desktopPaddin
   };
 
   const statusColor =
-    device.status === 'offline' || position?.attributes?.output === 1
+    device?.status === 'offline' || position?.attributes?.output === 1
       ? 'error'
-      : device.status === 'unknown'
+      : device?.status === 'unknown'
         ? 'default'
         : position?.attributes?.ignition
           ? 'success'
