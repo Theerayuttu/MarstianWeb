@@ -23,7 +23,7 @@
     "hls.js": "^1.7.5",
     "maplibre-gl": "^6.23.0",
     "maplibre-google-maps": "^1.1.0",
-    "mui-file-input": "^9.0.0",
+    "mui-file-input": "^10.0.2",
     "pmtiles": "^4.4.1",
     "react": "^19.3.1",
     "react-country-flag": "3.1.0",
